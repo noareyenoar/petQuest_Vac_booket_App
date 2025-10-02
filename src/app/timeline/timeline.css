@@ -1,0 +1,184 @@
+/* General Styles */
+:host {
+  display: block;
+  font-family: 'Kanit', sans-serif;
+  background-color: #f0f4f8;
+  padding: 20px;
+}
+
+.timeline-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Header */
+.timeline-header {
+  background-color: #005f73;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.header-content h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.header-content p {
+  margin: 0;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.xp-progress {
+  text-align: right;
+}
+
+.xp-progress label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.progress-bar-container {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  height: 12px;
+  width: 200px;
+  display: inline-block;
+  margin: 0 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: #e53935; /* Red for health */
+  height: 100%;
+  border-radius: 10px;
+}
+
+.xp-progress span {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.xp-total {
+  margin: 5px 0 0;
+  font-size: 0.9rem;
+}
+
+/* Quests Container */
+.quests-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.quests-container h2 {
+  font-size: 1.8rem;
+  color: #003440;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* Timeline and Quest Items */
+.timeline {
+  position: relative;
+}
+
+.quest-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.quest-icon-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 20px;
+  position: relative;
+}
+
+.quest-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  z-index: 1;
+}
+
+.timeline-line {
+  width: 2px;
+  background-color: #e0e0e0;
+  position: absolute;
+  top: 40px;
+  bottom: -20px; /* Extends line between items */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.quest-details {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  flex-grow: 1;
+  border-left: 5px solid;
+}
+
+.quest-details h3 {
+  margin: 0 0 5px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.quest-details p {
+  margin: 0;
+  color: #555;
+}
+
+.quest-details .meta {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 8px;
+}
+
+/* Item Status Styling */
+.status-completed .quest-icon { background-color: #4caf50; color: white; }
+.status-completed .quest-details { border-left-color: #4caf50; background-color: #e8f5e9; }
+
+.status-pending .quest-icon { background-color: #ffc107; color: white; }
+.status-pending .quest-details { border-left-color: #ffc107; background-color: #fff8e1; }
+
+.special-status .quest-icon { background-color: #673ab7; color: white; }
+.special-status .quest-details { border-left-color: #673ab7; background-color: #ede7f6; }
+
+/* Due Button */
+.due-button {
+  background-color: #005f73;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.due-button:hover {
+  background-color: #003440;
+}
+
+/* Remove line from last item */
+.quest-item:last-child .timeline-line {
+  display: none;
+}

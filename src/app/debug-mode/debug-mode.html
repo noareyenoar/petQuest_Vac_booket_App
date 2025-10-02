@@ -1,0 +1,17 @@
+<h1>Debug Mode</h1>
+<p>Use the buttons below to navigate to different pages in the application.</p>
+
+<div class="button-container">
+  @for (route of allRoutes; track route.path) {
+    <a [routerLink]="'/' + route.path">{{ route.path || '/' }}</a>
+  }
+</div>
+
+<div class="firestore-test-container">
+  <h2>Firestore Test</h2>
+  <p>Use the form below to add data to the 'debug' collection in Firestore.</p>
+  <form (submit)="addTestData(debugInput)">
+    <input type="text" #debugInput placeholder="Enter data to send to firestore" />
+    <button type="submit">Add Data</button>
+  </form>
+</div>

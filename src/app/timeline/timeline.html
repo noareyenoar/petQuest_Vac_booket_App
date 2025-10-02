@@ -1,0 +1,57 @@
+<div class="timeline-container">
+  <!-- Header -->
+  <header class="timeline-header">
+    <div class="header-content">
+      <h1>ไทม์ไลน์สุขภาพของ {{ petName }}</h1>
+      <p>Guardian: {{ guardianId }}</p>
+    </div>
+    <div class="xp-progress">
+      <label>ระดับการป้องกันสุขภาพ</label>
+      <div class="progress-bar-container">
+        <div class="progress-bar" [style.width.%]="healthPercentage"></div>
+      </div>
+      <span>{{ healthPercentage }}%</span>
+      <p class="xp-total">XP สะสม: {{ totalXp }}</p>
+    </div>
+  </header>
+
+  <!-- Health Quests -->
+  <main class="quests-container">
+    <h2>ภารกิจสุขภาพ (Health Quests)</h2>
+    <div class="timeline">
+      @for (quest of quests; track quest.title) {
+        <div class="quest-item" [ngClass]="getQuestClass(quest)">
+          <div class="quest-icon-container">
+            <div class="quest-icon">{{ getQuestIcon(quest) }}</div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="quest-details">
+            <h3>{{ quest.title }} ({{ quest.thaiTitle }})</h3>
+            @if (quest.status === 'completed') {
+              <p>ทำสำเร็จเมื่อ: {{ quest.date }}</p>
+            }
+            @if (quest.status !== 'completed' && quest.dueDate) {
+              <p>กำหนดถัดไป: {{ quest.dueDate }}</p>
+            }
+            <p class="meta">ประเภท: {{ quest.type }} | ค่า XP: {{ quest.xp }}</p>
+            
+            @if (quest.status === 'pending' && quest.isDue) {
+              <button class="due-button" (click)="completeQuest(quest)">ถึงถูก (ทำแล้ววันนี้) +{{ quest.xp }} XP</button>
+            }
+          </div>
+        </div>
+      }
+      <!-- Special Status -->
+      <div class="quest-item special-status">
+          <div class="quest-icon-container">
+            <div class="quest-icon">⭐</div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="quest-details">
+            <h3>สถานะ Perfect Health</h3>
+            <p>ภารกิจสำเร็จแล้ว! โปรดรอการอัปเดตข้อมูลการดูแลครั้งถัดไปจากคลินิก</p>
+          </div>
+        </div>
+    </div>
+  </main>
+</div>

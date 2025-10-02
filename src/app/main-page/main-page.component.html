@@ -1,0 +1,119 @@
+<div class="container">
+    <header>
+        <button class="clinic-button" (click)="navigateToClinic()">สำหรับคลินิก</button>
+    </header>
+
+    <main>
+        <div class="title-container">
+            <h1>Pet Guardian Quest</h1>
+            <p>ติดตามภารกิจดูแลสุขภาพเพื่อนซี้สี่ขาของคุณ</p>
+        </div>
+
+        @if (!searchPerformed()) {
+        <!-- Search Form -->
+        <div class="login-card">
+            <h2>ตรวจสอบบันทึกสุขภาพ</h2>
+            <form (ngSubmit)="onSearch()">
+                <div class="input-group">
+                    <label for="owner-phone">เบอร์โทรศัพท์เจ้าของ</label>
+                    <input type="tel" id="owner-phone" name="owner-phone" [ngModel]="ownerPhone()" (ngModelChange)="ownerPhone.set($event)" placeholder="0812345678">
+                </div>
+                <div class="input-group">
+                    <label for="pet-name">ชื่อสัตว์เลี้ยง</label>
+                    <input type="text" id="pet-name" name="pet-name" [ngModel]="petName()" (ngModelChange)="petName.set($event)" placeholder="โลล่า">
+                </div>
+                <button type="submit" class="submit-button">ค้นหาภารกิจ</button>
+            </form>
+        </div>
+        } @else {
+        <!-- Timeline / Results View -->
+        <div class="timeline-container">
+            <button class="reset-button" (click)="resetSearch()">ค้นหาใหม่</button>
+
+            @if (error() && !petNotFound()) {
+            <div class="error-card">
+                <h3>เกิดข้อผิดพลาด</h3>
+                <p>{{ error() }}</p>
+            </div>
+            }
+
+            @if (petNotFound()) {
+              <div class="login-card">
+                <h2>ลงทะเบียนสัตว์เลี้ยงใหม่</h2>
+                <p>{{ error() }}</p>
+                <form (ngSubmit)="registerPet()">
+                    <div class="input-group">
+                        <label>ชนิดสัตว์เลี้ยง</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="pet-type" value="dog" [ngModel]="petType()" (ngModelChange)="petType.set($event)"> สุนัข</label>
+                            <label><input type="radio" name="pet-type" value="cat" [ngModel]="petType()" (ngModelChange)="petType.set($event)"> แมว</label>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="pet-age">อายุ (ปี)</label>
+                        <input type="number" id="pet-age" name="pet-age" [ngModel]="petAge()" (ngModelChange)="petAge.set($event)" placeholder="3">
+                    </div>
+                    <div class="input-group">
+                        <label>วัคซีนที่เคยได้รับ</label>
+                        @for (vaccine of availableVaccines(); track vaccine.id) {
+                          <label class="checkbox-label">
+                            <input type="checkbox" [value]="vaccine.id" (change)="onVaccineChange(vaccine.id!, $event.target.checked)">
+                            {{ vaccine.name_th }}
+                          </label>
+                        }
+                    </div>
+                    <button type="submit" class="submit-button">ลงทะเบียน</button>
+                </form>
+              </div>
+            }
+
+            @if (currentPet()) {
+              <div class="pet-profile-card">
+                  <h2>ข้อมูลสัตว์เลี้ยง</h2>
+                  <p><strong>ชื่อ:</strong> {{ currentPet()?.name }}</p>
+                  <p><strong>ชนิด:</strong> {{ currentPet()?.type === 'dog' ? 'สุนัข' : 'แมว' }}</p>
+                  <p><strong>อายุ:</strong> {{ currentPet()?.age }} ปี</p>
+                  <p><strong><i class="fas fa-star"></i> XP:</strong> {{ currentPet()?.xp }}</p>
+              </div>
+            }
+
+            @if (!petNotFound()) {
+              <!-- Recommended Quests -->
+              @if (nextQuest() && nextQuest()!.length > 0) {
+                <h2><i class="fas fa-star"></i> ภารกิจแนะนำ</h2>
+                @for (quest of nextQuest()!; track quest.quest_id) {
+                  <div class="quest-card next-quest" [class]="'priority-' + quest.priority">
+                      <div class="quest-header">
+                          <h3>{{ quest.quest_name_th }}</h3>
+                          <span class="priority-badge">{{ quest.priority }}</span>
+                      </div>
+                      <p><strong>กำหนดการ:</strong> {{ quest.due_date | date: 'fullDate' }}</p>
+                      <p>{{ quest.description_th }}</p>
+                      <p><strong><i class="fas fa-star"></i> XP:</strong> {{ quest.xp }}</p>
+                  </div>
+                }
+              }
+
+              <!-- Completed Quests -->
+              <h2><i class="fas fa-check-circle"></i> ภารกิจที่สำเร็จแล้ว</h2>
+              @if (records().length > 0) {
+              <ul class="timeline">
+                  @for (record of records(); track record.id) {
+                  <li class="timeline-item">
+                      <div class="quest-card completed-quest">
+                          <div class="timeline-dot"></div>
+                          <p class="quest-date"><strong>สำเร็จภารกิจเมื่อ:</strong> {{ getCompletedDate(record.date_completed) | date: 'fullDate' }}</p>
+                          <p><strong>ภารกิจ:</strong> {{ getQuestName(record.quest_id) }}</p>
+                          <p><strong><i class="fas fa-star"></i> XP ที่ได้รับ:</strong> {{ getQuestXp(record.quest_id) }}</p>
+                      </div>
+                  </li>
+                  }
+              </ul>
+              } @else if (!error()) {
+              <p class="no-records">ไม่พบประวัติการรักษาที่เสร็จสมบูรณ์</p>
+              }
+            }
+        </div>
+        }
+    </main>
+</div>

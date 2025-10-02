@@ -1,0 +1,43 @@
+
+## Firestore Database Architecture
+
+This document outlines the database schema for the Angular application.
+
+### Collections:
+
+1.  **pets**: This collection stores information about the pets.
+    *   **id**: (auto-generated) a unique identifier for each pet.
+    *   **name**: The name of the pet (e.g., "Fluffy").
+    *   **type**: The type of pet (e.g., "Dog", "Cat").
+    *   **breed**: The breed of the pet (e.g., "Golden Retriever").
+    *   **age**: The age of the pet in years.
+    *   **ownerId**: The ID of the user who owns the pet.
+
+2.  **vets**: This collection stores information about the veterinarians.
+    *   **id**: (auto-generated) a unique identifier for each vet.
+    *   **name**: The name of the vet (e.g., "Dr. Smith").
+    *   **specialty**: The vet's area of specialization (e.g., "General Practice", "Surgery").
+    *   **clinicId**: The ID of the clinic where the vet works.
+
+3.  **clinics**: This collection stores information about the veterinary clinics.
+    *   **id**: (auto-generated) a unique identifier for each clinic.
+    *   **name**: The name of the clinic (e.g., "Happy Paws Vet Clinic").
+    *   **address**: The address of the clinic.
+    *   **phoneNumber**: The contact phone number for the clinic.
+
+4.  **appointments**: This collection stores information about appointments.
+    *   **id**: (auto-generated) a unique identifier for each appointment.
+    *   **petId**: The ID of the pet for the appointment.
+    *   **vetId**: The ID of the vet for the appointment.
+    *   **clinicId**: The ID of the clinic for the appointment.
+    *   **date**: The date and time of the appointment.
+    *   **reason**: The reason for the appointment (e.g., "Annual Checkup").
+
+5.  **medicalRecords**: This collection stores the medical history of each pet.
+    *   **id**: (auto-generated) a unique identifier for each medical record.
+    *   **petId**: The ID of the pet.
+    *   **date**: The date of the medical record entry.
+    *   **vetId**: The ID of the vet who created the entry.
+    *   **diagnosis**: The diagnosis from the vet.
+    *   **treatment**: The treatment provided to the pet.
+

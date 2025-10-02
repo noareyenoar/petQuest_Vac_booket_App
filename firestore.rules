@@ -1,0 +1,24 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Quests are readable by authenticated users, but not client-writable.
+    match /quests/{questId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Prevent client-side modification
+    }
+
+    // PetQuests can be read and written only by the pet's owner.
+    match /pets/{petId}/pet_quests/{petQuestId} {
+      allow read, write: if request.auth != null && request.auth.uid == get(/databases/$(database)/documents/pets/$(petId)).data.ownerId;
+    }
+
+    // This is a temporary rule for all other collections to ensure existing functionality is not broken.
+    // It is configured to expire and should be replaced with more specific rules.
+    // The more specific rules for /quests and /pets/{petId}/pet_quests will be applied first.
+    match /{document=**} {
+      allow read, write: if request.time < timestamp.date(2025, 10, 29);
+    }
+  }
+}

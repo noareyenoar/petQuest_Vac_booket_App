@@ -1,0 +1,166 @@
+<div class="form-container">
+  <h1 class="motivational-header">เพิ่มลูกค้าประจำง่ายๆ แค่ปลายนิ้ว</h1>
+  <p class="instructional-text">
+    ตรวจสอบชื่อสถานพยาบาลและเบอร์โทรศัพท์ให้ถูกต้อง
+    ช่วยให้ลูกค้ากลับมาใช้บริการซ้ำอย่างต่อเนื่อง
+  </p>
+
+  <!-- Clinic Verification -->
+  <div class="card verification-card">
+    <div class="input-group">
+      <label for="clinic-name">ชื่อสถานพยาบาลสัตว์</label>
+      <input
+        type="text"
+        id="clinic-name"
+        name="clinicName"
+        [(ngModel)]="clinicName"
+        placeholder="กรอกชื่อคลินิกของคุณ"
+      />
+    </div>
+    <div class="input-group">
+      <label for="clinic-phone">เบอร์โทรศัพท์</label>
+      <input
+        type="tel"
+        id="clinic-phone"
+        name="clinicPhone"
+        [(ngModel)]="clinicPhone"
+        placeholder="กรอกเบอร์โทรศัพท์คลินิก"
+      />
+    </div>
+    <button class="verify-button" (click)="onVerifyClinic()">ตรวจสอบ</button>
+  </div>
+
+  <!-- Pet Record Form -->
+  <div class="card pet-record-card">
+    <h1 class="title">บันทึกประวัติการดูแลสัตว์เลี้ยง</h1>
+    <p class="subtitle">
+      กรอกข้อมูลด้านล่างเพื่อบันทึกประวัติการดูแลสุขภาพของสัตว์เลี้ยง
+    </p>
+
+    <form (ngSubmit)="onSubmit()" #recordForm="ngForm">
+      <!-- Pet Owner and Name -->
+      <div class="row">
+        <div class="input-group">
+          <label for="owner-phone">เบอร์โทรศัพท์เจ้าของ</label>
+          <input
+            type="tel"
+            id="owner-phone"
+            name="ownerPhone"
+            [(ngModel)]="formData.ownerPhone"
+            placeholder="0812345678"
+            required
+          />
+        </div>
+        <div class="input-group">
+          <label for="pet-name">ชื่อสัตว์เลี้ยง</label>
+          <input
+            type="text"
+            id="pet-name"
+            name="petName"
+            [(ngModel)]="formData.petName"
+            placeholder="โลล่า"
+            required
+          />
+        </div>
+      </div>
+
+      <!-- Care Items -->
+      <div class="care-items">
+        <label class="group-label">รายการที่ดูแล</label>
+        <p class="group-description">เลือกรายการทั้งหมดที่ให้บริการ</p>
+        <div class="checkbox-grid">
+          <div class="checkbox-item">
+            <input
+              type="checkbox"
+              id="vaccine"
+              name="vaccine"
+              [(ngModel)]="formData.careItems.vaccine"
+            />
+            <label for="vaccine">วัคซีนรวม</label>
+          </div>
+          <div class="checkbox-item">
+            <input
+              type="checkbox"
+              id="rabies"
+              name="rabies"
+              [(ngModel)]="formData.careItems.rabies"
+            />
+            <label for="rabies">วัคซีนพิษสุนัขบ้า</label>
+          </div>
+          <div class="checkbox-item">
+            <input
+              type="checkbox"
+              id="deworm"
+              name="deworm"
+              [(ngModel)]="formData.careItems.deworm"
+            />
+            <label for="deworm">ยาถ่ายพยาธิ</label>
+          </div>
+          <div class="checkbox-item">
+            <input
+              type="checkbox"
+              id="flea-tick"
+              name="flea-tick"
+              [(ngModel)]="formData.careItems.fleaTick"
+            />
+            <label for="flea-tick">ป้องกันเห็บหมัด</label>
+          </div>
+        </div>
+        <div class="input-group other-care-item">
+            <label for="other-care">อื่นๆ (โปรดระบุ)</label>
+            <input 
+                type="text" 
+                id="other-care" 
+                name="otherCare" 
+                [(ngModel)]="formData.careItems.other"
+                placeholder="เช่น ตัดขน, ทำแผล, ฯลฯ"
+            />
+        </div>
+      </div>
+
+      <!-- Dates -->
+      <div class="row">
+        <div class="input-group">
+          <label for="visit-date">วันที่ลงประวัติ</label>
+          <input
+            type="date"
+            id="visit-date"
+            name="visitDate"
+            [(ngModel)]="formData.visitDate"
+            required
+          />
+        </div>
+        <div class="input-group">
+          <label for="next-due-date">นัดครั้งต่อไป (ถ้ามี)</label>
+          <input
+            type="date"
+            id="next-due-date"
+            name="nextDueDate"
+            [(ngModel)]="formData.nextDueDate"
+          />
+        </div>
+      </div>
+
+      <!-- Additional Info -->
+      <div class="input-group">
+        <label for="additional-info">ข้อมูลเพิ่มเติม</label>
+        <textarea
+          id="additional-info"
+          name="additionalInfo"
+          [(ngModel)]="formData.additionalInfo"
+          rows="4"
+          placeholder="เช่น สัตว์เลี้ยงมีอาการปกติ, แนะนำให้สังเกตอาการ 2-3 วัน"
+        ></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button
+        type="submit"
+        class="submit-button"
+        [disabled]="!recordForm.form.valid"
+      >
+        บันทึกข้อมูล
+      </button>
+    </form>
+  </div>
+</div>

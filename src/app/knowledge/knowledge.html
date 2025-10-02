@@ -1,0 +1,50 @@
+<div class="knowledge-container">
+  <header class="knowledge-header">
+    <h1>โปรแกรมดูแลและป้องกัน</h1>
+    <p>เรามีโปรแกรมการดูแลที่ครอบคลุมเพื่อให้สัตว์เลี้ยงของคุณมีสุขภาพแข็งแรงและมีความสุข</p>
+  </header>
+
+  <main class="programs-grid">
+    @for (program of carePrograms; track program.id) {
+      <div class="card" (click)="selectProgram(program)">
+        <div class="card-icon-container">
+          <img [ngSrc]="program.icon" alt="{{ program.title }} icon" class="card-icon" width="40" height="40">
+        </div>
+        <h2 class="card-title">{{ program.title }}</h2>
+        <p class="card-description">{{ program.description }}</p>
+      </div>
+    }
+  </main>
+</div>
+
+<!-- Modal for displaying program details -->
+@if (selectedProgram(); as program) {
+  <div class="modal-overlay" (click)="closeModal()">
+    <div class="modal-panel" (click)="$event.stopPropagation()">
+      <header class="modal-header">
+        <h2>{{ program.title }}</h2>
+        <button class="close-button" (click)="closeModal()">×</button>
+      </header>
+      <main class="modal-content">
+        <p class="intro-text">{{ program.details.intro }}</p>
+
+        <!-- Infographic-style Timeline -->
+        <div class="timeline">
+          @for (item of program.details.recommendations; track item.title) {
+            <div class="timeline-card">
+              <div class="timeline-icon-container">
+                <img [ngSrc]="item.icon" alt="" class="timeline-icon" width="32" height="32">
+              </div>
+              <div class="timeline-card-content">
+                <div class="timeline-time">{{ item.time }}</div>
+                <h3 class="timeline-title">{{ item.title }}</h3>
+                <p class="timeline-description" [innerHTML]="item.description"></p>
+              </div>
+            </div>
+          }
+        </div>
+
+      </main>
+    </div>
+  </div>
+}

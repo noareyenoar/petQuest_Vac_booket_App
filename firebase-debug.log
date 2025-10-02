@@ -1,0 +1,260 @@
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-30T14:35:18.803Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:18.803Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:18.804Z] > refreshing access token with scopes: []
+[debug] [2025-09-30T14:35:18.807Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-30T14:35:18.808Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:18.839Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:18.839Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:18.840Z] > refreshing access token with scopes: []
+[debug] [2025-09-30T14:35:18.841Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-30T14:35:18.841Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:18.845Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:18.846Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:18.846Z] > refreshing access token with scopes: []
+[debug] [2025-09-30T14:35:18.847Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-30T14:35:18.847Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:18.851Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:18.852Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:18.852Z] > refreshing access token with scopes: []
+[debug] [2025-09-30T14:35:18.852Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-30T14:35:18.853Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-30T14:35:19.007Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:19.007Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:19.007Z] > refreshing access token with scopes: []
+[debug] [2025-09-30T14:35:19.008Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-30T14:35:19.008Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.011Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:19.012Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:19.012Z] > refreshing access token with scopes: []
+[debug] [2025-09-30T14:35:19.012Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-30T14:35:19.013Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.043Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:19.043Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:19.043Z] > refreshing access token with scopes: []
+[debug] [2025-09-30T14:35:19.049Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-30T14:35:19.049Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.053Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:19.053Z] Checked if tokens are valid: false, expires at: 1759235084407
+[debug] [2025-09-30T14:35:19.058Z] > refreshing access token with scopes: []
+[debug] [2025-09-30T14:35:19.066Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-30T14:35:19.066Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.133Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-30T14:35:19.133Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.166Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [none]
+[debug] [2025-09-30T14:35:19.167Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ x-goog-quota-user=projects/fast-vac
+[debug] [2025-09-30T14:35:19.180Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-30T14:35:19.180Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.200Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-09-30T14:35:19.200Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-09-30T14:35:19.205Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-30T14:35:19.205Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.220Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-09-30T14:35:19.220Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-09-30T14:35:19.230Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-30T14:35:19.231Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.249Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-09-30T14:35:19.249Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-09-30T14:35:19.273Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-30T14:35:19.273Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.289Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [none]
+[debug] [2025-09-30T14:35:19.289Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-09-30T14:35:19.292Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-30T14:35:19.292Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.307Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-09-30T14:35:19.308Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-09-30T14:35:19.313Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-30T14:35:19.313Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.328Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [none]
+[debug] [2025-09-30T14:35:19.328Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ x-goog-quota-user=projects/fast-vac
+[debug] [2025-09-30T14:35:19.338Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-30T14:35:19.339Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-30T14:35:19.360Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [none]
+[debug] [2025-09-30T14:35:19.360Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-09-30T14:35:20.344Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com 403
+[debug] [2025-09-30T14:35:20.344Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [omitted]
+[debug] [2025-09-30T14:35:20.348Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-09-30T14:35:20.350Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-09-30T14:35:20.387Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-09-30T14:35:20.388Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-09-30T14:35:20.388Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-09-30T14:35:20.388Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-09-30T14:35:20.397Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-09-30T14:35:20.397Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-09-30T14:35:20.475Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com 403
+[debug] [2025-09-30T14:35:20.476Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [omitted]
+[debug] [2025-09-30T14:35:20.732Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ 200
+[debug] [2025-09-30T14:35:20.732Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [omitted]
+[debug] [2025-09-30T14:35:20.778Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ 200
+[debug] [2025-09-30T14:35:20.779Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-30T14:35:20.782Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-30T14:35:20.782Z] > authorizing via signed-in user (noarlplp@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-30T14:35:21.806Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-30T14:35:21.806Z] > authorizing via signed-in user (noarlplp@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-02T13:49:40.577Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.578Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.578Z] > refreshing access token with scopes: []
+[debug] [2025-10-02T13:49:40.583Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-02T13:49:40.583Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.621Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.622Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.622Z] > refreshing access token with scopes: []
+[debug] [2025-10-02T13:49:40.623Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-02T13:49:40.623Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.628Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.628Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.628Z] > refreshing access token with scopes: []
+[debug] [2025-10-02T13:49:40.629Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-02T13:49:40.630Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.633Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.633Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.633Z] > refreshing access token with scopes: []
+[debug] [2025-10-02T13:49:40.634Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-02T13:49:40.634Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-02T13:49:40.698Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.698Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.699Z] > refreshing access token with scopes: []
+[debug] [2025-10-02T13:49:40.699Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-02T13:49:40.699Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.702Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.702Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.702Z] > refreshing access token with scopes: []
+[debug] [2025-10-02T13:49:40.703Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-02T13:49:40.703Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.706Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.706Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.706Z] > refreshing access token with scopes: []
+[debug] [2025-10-02T13:49:40.707Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-02T13:49:40.707Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.709Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.709Z] Checked if tokens are valid: false, expires at: 1759246518339
+[debug] [2025-10-02T13:49:40.709Z] > refreshing access token with scopes: []
+[debug] [2025-10-02T13:49:40.710Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-10-02T13:49:40.710Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.756Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-02T13:49:40.757Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.798Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-02T13:49:40.799Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:49:40.817Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-02T13:49:40.818Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.831Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [none]
+[debug] [2025-10-02T13:49:40.831Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:49:40.841Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-02T13:49:40.842Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.854Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-02T13:49:40.854Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:49:40.862Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-02T13:49:40.862Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.873Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [none]
+[debug] [2025-10-02T13:49:40.873Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:49:40.877Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-02T13:49:40.877Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.887Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [none]
+[debug] [2025-10-02T13:49:40.888Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:49:40.891Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-02T13:49:40.891Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.902Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [none]
+[debug] [2025-10-02T13:49:40.902Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:49:40.905Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-02T13:49:40.905Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.917Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-10-02T13:49:40.917Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:49:40.931Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-10-02T13:49:40.931Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-10-02T13:49:40.945Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-10-02T13:49:40.945Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:49:41.824Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com 403
+[debug] [2025-10-02T13:49:41.825Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [omitted]
+[debug] [2025-10-02T13:49:41.853Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-02T13:49:41.853Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-02T13:49:41.910Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com 403
+[debug] [2025-10-02T13:49:41.910Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [omitted]
+[debug] [2025-10-02T13:49:41.954Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-02T13:49:41.955Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-02T13:49:41.997Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-10-02T13:49:41.997Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-10-02T13:49:42.000Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-10-02T13:49:42.001Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-10-02T13:49:42.233Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ 200
+[debug] [2025-10-02T13:49:42.233Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [omitted]
+[debug] [2025-10-02T13:49:42.248Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ 200
+[debug] [2025-10-02T13:49:42.249Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-02T13:49:42.253Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-02T13:49:42.254Z] > authorizing via signed-in user (noarlplp@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-02T13:54:21.858Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:21.860Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:21.863Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:21.863Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:21.870Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:21.871Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:21.873Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:21.873Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:21.875Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [none]
+[debug] [2025-10-02T13:54:21.875Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:54:21.924Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-02T13:54:21.925Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:54:21.929Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-10-02T13:54:21.929Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:54:21.932Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [none]
+[debug] [2025-10-02T13:54:21.933Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com x-goog-quota-user=projects/fast-vac
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-02T13:54:22.042Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:22.042Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:22.044Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:22.044Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:22.047Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:22.047Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:22.048Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:22.049Z] Checked if tokens are valid: true, expires at: 1759416579931
+[debug] [2025-10-02T13:54:22.049Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [none]
+[debug] [2025-10-02T13:54:22.049Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:54:22.052Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-02T13:54:22.052Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:54:22.055Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-10-02T13:54:22.055Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:54:22.058Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [none]
+[debug] [2025-10-02T13:54:22.058Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com x-goog-quota-user=projects/fast-vac
+[debug] [2025-10-02T13:54:22.581Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ 200
+[debug] [2025-10-02T13:54:22.582Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [omitted]
+[debug] [2025-10-02T13:54:23.053Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-02T13:54:23.055Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-02T13:54:23.059Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-10-02T13:54:23.059Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-10-02T13:54:23.073Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com 403
+[debug] [2025-10-02T13:54:23.073Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [omitted]
+[debug] [2025-10-02T13:54:23.125Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-10-02T13:54:23.125Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-10-02T13:54:23.131Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com 403
+[debug] [2025-10-02T13:54:23.131Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebaseio.com [omitted]
+[debug] [2025-10-02T13:54:23.145Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ 200
+[debug] [2025-10-02T13:54:23.146Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/ [omitted]
+[debug] [2025-10-02T13:54:23.176Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-02T13:54:23.178Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fast-vac/services/firebasedataconnect.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-02T13:54:23.197Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-02T13:54:23.198Z] > authorizing via signed-in user (noarlplp@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-02T13:54:23.252Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-02T13:54:23.252Z] > authorizing via signed-in user (noarlplp@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-02T13:54:23.275Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-02T13:54:23.275Z] > authorizing via signed-in user (noarlplp@gmail.com)

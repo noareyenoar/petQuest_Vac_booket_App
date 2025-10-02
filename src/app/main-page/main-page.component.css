@@ -1,0 +1,239 @@
+/* General Container and Layout */
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+    font-family: 'Sarabun', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 2rem;
+}
+
+main {
+    text-align: center;
+}
+
+.title-container h1 {
+    font-size: 3rem;
+    color: #3c4a63;
+    font-weight: 800;
+}
+
+.title-container p {
+    font-size: 1.2rem;
+    color: #6b7b93;
+    margin-bottom: 3rem;
+}
+
+/* Buttons */
+.clinic-button, .submit-button, .reset-button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.clinic-button {
+    background-color: #f0f4f8;
+    color: #3c4a63;
+}
+
+.clinic-button:hover {
+    background-color: #e1e8f0;
+}
+
+.submit-button {
+    background: linear-gradient(45deg, #4d7cff, #6f42c1);
+    color: white;
+    width: 100%;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.reset-button {
+    background-color: #6c757d;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+/* Search/Login Card */
+.login-card, .error-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.login-card h2 {
+    margin-top: 0;
+    margin-bottom: 2rem;
+    color: #3c4a63;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #4b5f7e;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dbe2ea;
+    border-radius: 10px;
+}
+
+/* Timeline & Quest Cards */
+.timeline-container {
+    text-align: left;
+}
+
+.quest-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+    border-left: 5px solid;
+}
+
+.quest-card h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.quest-card .quest-date {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+/* Next Quest Card */
+.quest-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.priority-badge {
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: white;
+}
+
+.next-quest.priority-สูง {
+    border-color: #dc3545;
+}
+
+.next-quest.priority-สูง .priority-badge {
+    background-color: #dc3545;
+}
+
+.next-quest.priority-ปกติ {
+    border-color: #ffc107;
+}
+
+.next-quest.priority-ปกติ .priority-badge {
+    background-color: #ffc107;
+}
+
+.next-quest.priority-ต่ำ {
+    border-color: #17a2b8;
+}
+
+.next-quest.priority-ต่ำ .priority-badge {
+    background-color: #17a2b8;
+}
+
+
+/* Completed Quest Card */
+.completed-quest {
+    border-color: #28a745;
+}
+
+/* Timeline Specific Styles */
+.timeline {
+    list-style: none;
+    padding: 0;
+    position: relative;
+}
+
+.timeline:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 20px;
+    width: 3px;
+    background-color: #e9ecef;
+    z-index: -1;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 50px; /* Space for the dot */
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 11px; /* (20px from timeline:before - (18px/2)) + 3px/2 */
+    top: calc(1.5rem + 5px); /* Align with the card's padding start */
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #28a745;
+    border: 3px solid white;
+}
+
+.care-items-list ul {
+    padding-left: 20px;
+    list-style: none;
+}
+
+.care-items-list i {
+    margin-right: 8px;
+    color: #28a745;
+}
+
+.care-tag {
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+i.fa-star, i.fa-check-circle {
+    margin-right: 10px;
+}
+
+.error-card {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-left: 5px solid #f5c6cb;
+    padding: 1.5rem;
+}
